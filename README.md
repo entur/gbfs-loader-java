@@ -75,6 +75,28 @@ The following implementations are provided in this library: `Oauth2ClientCredent
 `RequestAuthenticator` interface to provide use custom authentication schemes.
 
 
-## Maven central
-This project is available in the central maven repository.
-See https://search.maven.org/search?q=g:org.entur.gbfs
+## Maven Central
+
+[![Maven Central](https://img.shields.io/maven-central/v/org.entur.gbfs/gbfs-loader-java)](https://central.sonatype.com/artifact/org.entur.gbfs/gbfs-loader-java)
+
+```xml
+<dependency>
+    <groupId>org.entur.gbfs</groupId>
+    <artifactId>gbfs-loader-java</artifactId>
+    <version>VERSION</version>
+</dependency>
+```
+
+## Releasing
+
+Pushes to `master` only build. To publish a release to Maven Central, open
+[Actions > Release to Maven Central](https://github.com/entur/gbfs-loader-java/actions/workflows/release.yml),
+click **Run workflow** and choose the increment:
+
+| From `1.2.3-SNAPSHOT` | Releases | Next version |
+|---|---|---|
+| `patch` (default) | 1.2.3 | 1.2.4-SNAPSHOT |
+| `minor` | 1.3.0 | 1.3.1-SNAPSHOT |
+| `major` | 2.0.0 | 2.0.1-SNAPSHOT |
+
+The workflow commits both versions to `master` and tags the release. Do not change the version in `pom.xml` by hand.
